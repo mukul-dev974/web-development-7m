@@ -27,7 +27,7 @@ async function getBlogData(){
         console.log(postdata);
         console.log(commentdata);
         
-        console.log("fetch complete.");
+        console.log("Fetch complete.");
         
 
 
