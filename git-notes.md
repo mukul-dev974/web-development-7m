@@ -1,0 +1,1 @@
+- Practiced `git merge` and manual merge conflict resolution (`index.html`).
