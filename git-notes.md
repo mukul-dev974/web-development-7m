@@ -1,2 +1,3 @@
 - Practiced `git merge` and manual merge conflict resolution (`index.html`).
 - Configured GitHub SSH authentication (`ed25519`) and practiced `git diff`, `git stash`, and `git rebase`.
+- Completed Git & GitHub section: Pull Requests (PRs), open-source fork/branch workflow, and final assessment.
